@@ -1,1 +1,15 @@
-# examples
+# Tactord Examples
+
+Runnable examples of local resource coordination with the pinned Tactord SDK.
+
+```sh
+npm install
+npm run demo
+npm test
+```
+
+The default example allocates 10,000 of 12,500 requested units and defers 2,500. Inspect the printed plan to see the processing order and each allocation.
+
+No funds, wallets, network access or live agents are used during the simulation. For an agent-host integration, see [MCP setup](https://github.com/tactordagents/mcp).
+
+MIT.

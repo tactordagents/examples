@@ -1,0 +1,16 @@
+{
+  "name": "@tactordagents/examples",
+  "private": true,
+  "type": "module",
+  "version": "0.1.0",
+  "scripts": {
+    "demo": "node examples/allocation.js",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "dependencies": {
+    "@tactordagents/sdk": "git+https://github.com/tactordagents/sdk.git#2aa89f7e8418f27b733f1f1a2c34be374ab569e5"
+  }
+}
