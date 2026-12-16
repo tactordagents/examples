@@ -1,5 +1,11 @@
 # Tactord Examples
 
+<p><img src="https://raw.githubusercontent.com/tactordagents/Tactord/main/public/tactord.svg" width="42" alt="Tactord mark"></p>
+
+[![CI](https://github.com/tactordagents/examples/actions/workflows/test.yml/badge.svg?branch=main)](https://github.com/tactordagents/examples/actions/workflows/test.yml)
+
+[Website](https://tactord.com) · [Ecosystem](https://github.com/tactordagents) · [Changelog](CHANGELOG.md)
+
 Runnable examples of local resource coordination with the pinned Tactord SDK.
 
 ```sh
